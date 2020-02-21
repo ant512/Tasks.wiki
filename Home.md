@@ -16,5 +16,5 @@
 
 === Documentation ===
 
-* [[What_it_Does|What it Does]]
-* [[Creating_a_Project|Creating a Project]]
+* [What it Does](what-it-does)
+* [Creating a Project](Creating a Project)
