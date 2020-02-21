@@ -1,0 +1,1 @@
+This library does all the back-end heavy lifting required to create a Gantt chart.  Given a project model, which consists of tasks (which may contain subtasks) and dependencies between them, the library can calculate the start and end date of those tasks.  It bases the date calculations on a predefined working week in order to more accurately reflect enterprise working patterns.
