@@ -17,4 +17,4 @@
 ## Documentation
 
 * [What it Does](what-it-does)
-* [Creating a Project](Creating a Project)
+* [Creating a Project](creating-a-project)
