@@ -14,7 +14,7 @@
 * Start and end dates of tasks are calculated automatically.
 * Dates take into account a working week as defined by the [[http://bitbucket.org/ant512/workingweek|Working Week library]].
 
-=== Documentation ===
+## Documentation
 
 * [What it Does](what-it-does)
 * [Creating a Project](Creating a Project)
