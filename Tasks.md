@@ -1,5 +1,3 @@
-# Tasks
-
 ## Summary
 
 * C# library for .NET4.
